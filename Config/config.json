@@ -1,0 +1,6 @@
+{
+  "APPIUM_URL": "http://127.0.0.1:14723",
+  "IOS_UDID": "",
+  "BUNDLE_ID": "fr.unqualifiable.demoMobile",
+  "WEBDRIVER_URL": "http://127.0.0.1:18100"
+}
